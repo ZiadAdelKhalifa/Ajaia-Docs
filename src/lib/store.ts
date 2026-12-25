@@ -860,7 +860,10 @@ const globalForStore = globalThis as unknown as {
 
 export function getStore(): DocumentStore {
   if (!globalForStore.__ajaiaStore) {
-    const databaseUrl = process.env.DATABASE_URL?.trim();
+    // Fallback to lowercase database_url when Vercel env var was created without uppercase casing.
+    const databaseUrl = (
+      process.env.DATABASE_URL || process.env.database_url
+    )?.trim();
     globalForStore.__ajaiaStore = databaseUrl
       ? createPostgresStore(databaseUrl)
       : createFileStore();
