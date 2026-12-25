@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  serverExternalPackages: ["pg", "mammoth", "sanitize-html"],
+  serverExternalPackages: ["pg", "mammoth"],
   poweredByHeader: false,
 };
 
