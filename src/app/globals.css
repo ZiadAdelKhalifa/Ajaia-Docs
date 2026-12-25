@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f6f7f9;
+  color: #111827;
+  font-family: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scoped typography for the TipTap document sheet */
+.ajaia-editor {
+  outline: none;
+  min-height: 520px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #1f2937;
+}
+
+.ajaia-editor > *:first-child {
+  margin-top: 0;
+}
+
+.ajaia-editor h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.ajaia-editor h2 {
+  font-size: 1.45rem;
+  font-weight: 650;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: #111827;
+  margin: 1.35rem 0 0.6rem;
+}
+
+.ajaia-editor h3 {
+  font-size: 1.18rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #1e293b;
+  margin: 1.1rem 0 0.45rem;
+}
+
+.ajaia-editor p {
+  margin: 0 0 0.85rem;
+}
+
+.ajaia-editor ul {
+  list-style-type: disc;
+  padding-left: 1.6rem;
+  margin: 0.4rem 0 0.9rem;
+}
+
+.ajaia-editor ol {
+  list-style-type: decimal;
+  padding-left: 1.6rem;
+  margin: 0.4rem 0 0.9rem;
+}
+
+.ajaia-editor li {
+  margin: 0.2rem 0;
+}
+
+.ajaia-editor li > p {
+  margin: 0;
+}
+
+.ajaia-editor blockquote {
+  border-left: 3px solid #cbd5e1;
+  padding-left: 1rem;
+  color: #475569;
+  font-style: italic;
+  margin: 1rem 0;
+}
+
+.ajaia-editor code {
+  background: #f1f5f9;
+  border-radius: 4px;
+  padding: 0.12rem 0.35rem;
+  font-size: 0.9em;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.ajaia-editor pre {
+  background: #0f172a;
+  color: #e2e8f0;
+  padding: 0.9rem 1.1rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.ajaia-editor pre code {
+  background: transparent;
+  padding: 0;
+  color: inherit;
+}
+
+.ajaia-editor hr {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 1.5rem 0;
+}
+
+.ajaia-editor u {
+  text-underline-offset: 3px;
+}
+
+.ajaia-editor p.is-editor-empty:first-child::before {
+  color: #94a3b8;
+  content: attr(data-placeholder);
+  float: left;
+  height: 0;
+  pointer-events: none;
+}

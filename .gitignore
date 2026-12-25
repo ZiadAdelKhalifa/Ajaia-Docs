@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+coverage
+.env
+.env.local
+.env*.local
+data/store.json
+data/store.json.tmp
+*.log
+.DS_Store
+Thumbs.db
+.vercel
+*.tsbuildinfo

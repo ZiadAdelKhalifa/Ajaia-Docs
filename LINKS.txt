@@ -1,0 +1,16 @@
+Ajaia Docs — Important Links
+=============================
+
+Live Deployment URL:
+[ADD_VERCEL_URL_AFTER_DEPLOY]
+
+Walkthrough Video URL (3-5 min, unlisted Loom or YouTube):
+[ADD_LOOM_OR_YOUTUBE_URL]
+
+GitHub Repository URL (optional):
+[ADD_GITHUB_URL]
+
+Demo Accounts (password: demo-password):
+- maya@ajaia.demo (Maya Lin — Product Lead)
+- omar@ajaia.demo (Omar Hassan — Software Engineer)
+- sara@ajaia.demo (Sara Khalil — Product Designer)
